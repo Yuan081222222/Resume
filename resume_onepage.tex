@@ -1,0 +1,124 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.46in, bottom=0.46in, left=0.50in, right=0.50in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{XCharter}
+\usepackage[protrusion=true, expansion=true]{microtype}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[explicit]{titlesec}
+\definecolor{accent}{HTML}{1F4E79}
+\usepackage[colorlinks=true, urlcolor=accent, linkcolor=accent]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\hyphenpenalty=5000
+\exhyphenpenalty=5000
+
+\titleformat{\section}
+  {\normalsize\bfseries\color{accent}}
+  {}{0em}
+  {\MakeUppercase{#1}}
+  [\vspace{1.5pt}{\color{accent}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{7.5pt}{3.5pt}
+
+\setlist[itemize]{leftmargin=1.25em, nosep, topsep=2pt, itemsep=1.3pt}
+
+\begin{document}
+
+% --------------- Header ---------------
+\begin{center}
+    {\LARGE\bfseries Chun-Yuan Chen}\\[3pt]
+    \small
+    \href{mailto:yuan890812@gmail.com}{yuan890812@gmail.com} \textbar\
+    +886 975-289-690 \textbar\
+    \href{https://www.linkedin.com/in/chun-yuan-chen-11a7b1216/}{LinkedIn} \textbar\
+    \href{https://github.com/Yuan081222222}{GitHub}
+\end{center}
+\vspace{-4pt}
+
+% --------------- Education ---------------
+\section*{Education}
+
+\textbf{National Sun Yat-Sen University} \hfill \textit{Kaohsiung, Taiwan}\\
+\textit{Master of Science in Electrical Engineering} \hfill \textit{09/2023 -- Present (Expected 12/2026)}
+\begin{itemize}
+    \item \textbf{Course Highlights:} Design and Analysis of Algorithms (A+), Wireless and Mobile Networks (A+)
+    \item \textbf{Exchange Student, Kyushu University} \hfill \textit{Fukuoka, Japan}\\
+          \textit{Graduate School of Information Science and Electrical Engineering} \hfill \textit{09/2025 -- 03/2026}
+          % Add exchange courses here if needed: \textbf{Course Highlights:} ...
+\end{itemize}
+
+\vspace{5pt}
+
+\textbf{National Changhua University of Education} \hfill \textit{Changhua, Taiwan}\\
+\textit{Bachelor of Business Administration in Information Management} \hfill \textit{02/2020 -- 07/2022}
+\begin{itemize}
+    \item \textbf{Course Highlights:} Big Data Analysis in Practice (A), Databases (A)
+\end{itemize}
+
+\vspace{5pt}
+
+\textbf{National Pingtung University} \hfill \textit{Pingtung, Taiwan}\\
+\textit{Bachelor of Engineering in Computer and Communication (Transferred to NCUE)} \hfill \textit{09/2018 -- 01/2020}
+
+% --------------- Skills ---------------
+\section*{Skills}
+
+\textbf{Programming Languages:} C++, Python, SQL, Go\\[1.5pt]
+\textbf{Tools \& Technologies:} PyTorch, Scikit-learn, Git, Docker, AWS\\[1.5pt]
+\textbf{Languages:} Mandarin (Native), English (Fluent; TOEIC Gold Certificate), Japanese (Basic)
+
+% --------------- Master Thesis ---------------
+\section*{Master Thesis}
+
+\textbf{Centralized Training-Based Multi-Agent Reinforcement Learning for LEO Satellite Handover}\\
+\textit{MARL-based handover strategy for LEO satellite networks to optimize network performance and reduce handover frequency.}
+\begin{itemize}
+    \item Applied Centralized Training with Decentralized Execution (CTDE) to train ground-terminal agents for handover decisions
+    \item Designed a reward function incorporating signal strength, load balancing, and handover costs
+    \item Evaluated via simulations, improving network throughput and reducing handover frequency over traditional methods
+\end{itemize}
+
+% --------------- Projects ---------------
+\section*{Projects}
+
+\textbf{Feature Selection for Yield Prediction in Semiconductor Manufacturing}\\
+\textit{Feature selection and yield prediction on an imbalanced semiconductor dataset using logistic regression and cross-validation.}
+\begin{itemize}
+    \item Built a reproducible pipeline covering preprocessing, feature selection, and cross-validation on real-world industrial data
+    \item Compared filter-based and embedded feature selection under a unified evaluation framework using balanced error rate
+    \item Identified informative process variables contributing to yield performance in a complex manufacturing system
+\end{itemize}
+
+\vspace{5pt}
+
+\textbf{Stabilized Deep Reinforcement Learning via Double-DQN (DDQN)}\\
+\textit{Implemented and compared standard DQN and Double-DQN architectures in Python and PyTorch for stable value estimation.}
+\begin{itemize}
+    \item Implemented Double Deep Q-Network (DDQN) from scratch to mitigate overestimation bias inherent in standard DQN
+    \item Integrated a CNN feature extractor with experience replay and decoupled target networks to stabilize training trajectories
+    \item Evaluated convergence in the real-time physics environment of Flappy Bird, achieving robust high-score baselines
+\end{itemize}
+
+\vspace{5pt}
+
+\textbf{Network Packet Transfer via TCP and UDP}\\
+\textit{Implemented TCP and UDP protocols in C++ to compare reliable and connectionless data transfer.}
+\begin{itemize}
+    \item Implemented TCP connection establishment, data transfer, and connection termination
+    \item Implemented UDP for fast, connectionless data transfer without reliability guarantees
+    \item Evaluated throughput and behavior of both protocols across varying network conditions and payload sizes
+\end{itemize}
+
+% --------------- Experience ---------------
+\section*{Experience}
+
+\textbf{Teaching Assistant} \hfill \textit{Kaohsiung, Taiwan}\\
+\textit{Design and Analysis of Algorithms} \hfill \textit{02/2025 -- 07/2025}
+\begin{itemize}
+    \item Managed classroom logistics, equipment setup, and environmental controls for graduate and undergraduate courses
+    \item Assisted course instructors with administrative tasks, attendance tracking, and instructional material distribution
+    \item Served as a point of contact between students and faculty to support smooth daily course operations
+\end{itemize}
+
+\end{document}
